@@ -1,0 +1,19 @@
+{
+  "name": "AIGENTS",
+  "version": "1.0.0",
+  "description": "A Playwright project for end-to-end testing.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "playwright": "^latest"
+  },
+  "devDependencies": {
+    "typescript": "^latest",
+    "@types/jest": "^latest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
